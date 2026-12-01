@@ -1,28 +1,22 @@
-ï»¿<p align="center">
-  <img src="assets/migration-banner.jpg" alt="ClawdBot ê¢â â MoltBot Migration" width="100%">
+<p align="center">
+  <img src="assets/migration-capa/capa.png" alt="ClawdBot → MoltBot Migration" width="100%">
 </p>
 
-> # ê¢Å¡Â ê¯Â¸Â Clawdbot estêÂ¡ sendo renomeado para **Moltbot**
+> # ⚠️ Clawdbot está sendo renomeado para **Moltbot**
 > 
-> Estamos trabalhando em uma versêÂ£o atualizada. Quando estiver estêÂ¡vel, o novo repositêÂ³rio serêÂ¡ disponibilizado para migraêÂ§êÂ£o.
+> Estamos trabalhando em uma versão atualizada. Quando estiver estável, o novo repositório será disponibilizado para migração.
 > 
-> **Enquanto isso, continue usando este repositêÂ³rio (docker-clawdbot) normalmente.**
+> **Enquanto isso, continue usando este repositório (docker-clawdbot) normalmente.**
 
 ---
 
 <p align="center">
-  <img src="assets/clawdbot-banner.jpg" alt="Clawdbot - AI Assistant" width="100%">
+  <img src="assets/clawdbot-capa/capa.png" alt="Clawdbot - AI Assistant" width="100%">
 </p>
 
-# ê°Å¸Â¦Å¾ Docker Clawdbot
+# 🦞 Docker Clawdbot
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
-
-Setup Docker para [Clawdbot](https://docs.clawd.bot) ê¢â¬â assistente pessoal de IA com hardening de seguranêÂ§a pronto pra usar.
+Setup Docker para [Clawdbot](https://docs.clawd.bot) — assistente pessoal de IA com hardening de segurança pronto pra usar.
 
 <p align="center">
   <img src="assets/clawdbot-robot.jpg" alt="Clawdbot Robot" width="300">
@@ -30,39 +24,39 @@ Setup Docker para [Clawdbot](https://docs.clawd.bot) ê¢â¬â assistente
 
 ## Funcionalidades
 
-- ê°Å¸ââ **SeguranêÂ§a reforêÂ§ada** ê¢â¬â segue o [Top 10 Security Checklist](SECURITY.md)
-- ê°Å¸ÂÂ³ **Setup com um comando** ê¢â¬â `docker compose up -d`
-- ê°Å¸âÂ **Secrets via variêÂ¡veis de ambiente** ê¢â¬â sem credenciais em texto puro
-- ê°Å¸âÂ¤ **Container nêÂ£o-root** ê¢â¬â roda como usuêÂ¡rio sem privilêÂ©gios
-- ê°Å¸âÂ **Logging habilitado** ê¢â¬â trilha de auditoria por padrêÂ£o
-- ê°Å¸âÂ± **Pronto pra Telegram** ê¢â¬â sêÂ³ adicionar o token do bot
-- ê°Å¸Å½â¢ê¯Â¸Â **TranscriêÂ§êÂ£o de êÂ¡udio** ê¢â¬â Faster Whisper incluso (opcional)
-- ê°Å¸ÂªÅ¸ **CompatêÂ­vel com Windows** ê¢â¬â `.gitattributes` forêÂ§a finais LF, Dockerfile corrige CRLF
+- 🔒 **Segurança reforçada** — segue o [Top 10 Security Checklist](SECURITY.md)
+- 🐳 **Setup com um comando** — `docker compose up -d`
+- 🔐 **Secrets via variáveis de ambiente** — sem credenciais em texto puro
+- 👤 **Container não-root** — roda como usuário sem privilégios
+- 📝 **Logging habilitado** — trilha de auditoria por padrão
+- 📱 **Pronto pra Telegram** — só adicionar o token do bot
+- 🎙️ **Transcrição de áudio** — Faster Whisper incluso (opcional)
+- 🪟 **Compatível com Windows** — `.gitattributes` força finais LF, Dockerfile corrige CRLF
 
-## InêÂ­cio RêÂ¡pido
+## Início Rápido
 
-### PrêÂ©-requisitos
+### Pré-requisitos
 
-| Plataforma | Requisito | InstalaêÂ§êÂ£o |
+| Plataforma | Requisito | Instalação |
 |------------|-----------|------------|
 | **Windows** | Docker Desktop | [docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop/) |
 | **Windows** | Git | [git-scm.com](https://git-scm.com/download/win) |
 | **Mac** | Docker Desktop | [docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop/) |
 | **Linux** | Docker Engine + Compose | `curl -fsSL https://get.docker.com \| sh` |
 
-> ê¢Å¡Â ê¯Â¸Â **UsuêÂ¡rios Windows:** Certifique-se de que o **Docker Desktop estêÂ¡ rodando** antes de continuar. Verifique o êÂ­cone do Docker na bandeja do sistema. Se o WSL mostrar `docker-desktop Stopped`, abra o Docker Desktop e aguarde ele iniciar.
+> ⚠️ **Usuários Windows:** Certifique-se de que o **Docker Desktop está rodando** antes de continuar. Verifique o ícone do Docker na bandeja do sistema. Se o WSL mostrar `docker-desktop Stopped`, abra o Docker Desktop e aguarde ele iniciar.
 
 ### 1. Clone o repo
 
 **Linux / Mac:**
 ```bash
-git clone https://github.com/linnoff88-dev/docker-clawdbot.git
+git clone https://github.com/linnoff88-dev/arckhe-docker-clawdbot.git
 cd docker-clawdbot
 ```
 
 **Windows (CMD ou PowerShell):**
 ```cmd
-git clone https://github.com/linnoff88-dev/docker-clawdbot.git
+git clone https://github.com/linnoff88-dev/arckhe-docker-clawdbot.git
 cd docker-clawdbot
 ```
 
@@ -86,19 +80,19 @@ Copy-Item .env.example .env
 notepad .env
 ```
 
-> ê¢Å¡Â ê¯Â¸Â **Importante:** VocêÂª DEVE criar E editar o arquivo `.env` antes de rodar `docker compose up`.
+> ⚠️ **Importante:** Você DEVE criar E editar o arquivo `.env` antes de rodar `docker compose up`.
 
 Abra o arquivo `.env` e substitua os valores placeholder pelas suas chaves reais:
 
 ```env
-# ê¢ÂÅ ERRADO (placeholder ê¢â¬â nêÂ£o vai funcionar):
+# ❌ ERRADO (placeholder — não vai funcionar):
 ANTHROPIC_API_KEY=sk-ant-your-key-here
 
-# ê¢Åâ¦ CERTO (sua chave real):
+# ✅ CERTO (sua chave real):
 ANTHROPIC_API_KEY=sk-ant-abc123-your-actual-key
 ```
 
-**MêÂ­nimo pra comeêÂ§ar:** VocêÂª precisa de pelo menos uma chave de provedor LLM (veja a tabela acima) e um token de gateway.
+**Mínimo pra começar:** Você precisa de pelo menos uma chave de provedor LLM (veja a tabela acima) e um token de gateway.
 
 Pra gerar um token de gateway seguro:
 ```bash
@@ -111,31 +105,31 @@ openssl rand -hex 24
 # Or just use any long random string (at least 24 characters)
 ```
 
-**ObrigatêÂ³rios:**
-- `GATEWAY_AUTH_TOKEN` ê¢â¬â gere com `openssl rand -hex 24`
+**Obrigatórios:**
+- `GATEWAY_AUTH_TOKEN` — gere com `openssl rand -hex 24`
 - **Um provedor LLM** (escolha um ou mais):
 
-| Provedor | VariêÂ¡vel de Ambiente | Obter Chave |
+| Provedor | Variável de Ambiente | Obter Chave |
 |----------|---------------------|-------------|
 | Anthropic (Claude) | `ANTHROPIC_API_KEY` | [console.anthropic.com](https://console.anthropic.com/) |
 | OpenAI (GPT) | `OPENAI_API_KEY` | [platform.openai.com](https://platform.openai.com/api-keys) |
 | OpenRouter (multi-modelo) | `OPENROUTER_API_KEY` | [openrouter.ai](https://openrouter.ai/) |
 | Google (Gemini) | `GOOGLE_API_KEY` | [ai.google.dev](https://ai.google.dev/) |
 
-> ê°Å¸âÂ¡ **Dica:** O OpenRouter dêÂ¡ acesso a mêÂºltiplos modelos (Claude, GPT, Llama, Gemini) com uma êÂºnica API key ê¢â¬â incluindo modelos gratuitos.
+> 💡 **Dica:** O OpenRouter dá acesso a múltiplos modelos (Claude, GPT, Llama, Gemini) com uma única API key — incluindo modelos gratuitos.
 
 **Opcionais:**
-- `TELEGRAM_BOT_TOKEN` ê¢â¬â pegue com o [@BotFather](https://t.me/BotFather)
-- `BRAVE_API_KEY` ê¢â¬â para busca na web
+- `TELEGRAM_BOT_TOKEN` — pegue com o [@BotFather](https://t.me/BotFather)
+- `BRAVE_API_KEY` — para busca na web
 
-### 3. Build e execuêÂ§êÂ£o
+### 3. Build e execução
 ```bash
 docker compose up -d
 ```
 
-> ê°Å¸âÂ¡ **Primeira execuêÂ§êÂ£o** leva alguns minutos pra fazer o build da imagem (baixa Node.js, FFmpeg, etc). As execuêÂ§êÂµes seguintes sêÂ£o instantêÂ¢neas.
+> 💡 **Primeira execução** leva alguns minutos pra fazer o build da imagem (baixa Node.js, FFmpeg, etc). As execuções seguintes são instantâneas.
 
-> ê¢Å¡Â ê¯Â¸Â **Erro no Windows "pipe/dockerDesktopLinuxEngine"?** O Docker Desktop nêÂ£o estêÂ¡ rodando. Abra ele pelo menu Iniciar e aguarde atêÂ© mostrar "Docker is running", depois tente novamente.
+> ⚠️ **Erro no Windows "pipe/dockerDesktopLinuxEngine"?** O Docker Desktop não está rodando. Abra ele pelo menu Iniciar e aguarde até mostrar "Docker is running", depois tente novamente.
 
 ### 4. Acesse o Webchat
 
@@ -146,14 +140,14 @@ http://localhost:18789/chat
 
 Quando solicitado, insira seu `GATEWAY_AUTH_TOKEN` do arquivo `.env` para autenticar.
 
-> ê°Å¸âÂ¡ **Dica:** VocêÂª tambêÂ©m pode acessar diretamente com: `http://localhost:18789/?token=SEU_TOKEN`
+> 💡 **Dica:** Você também pode acessar diretamente com: `http://localhost:18789/?token=SEU_TOKEN`
 
 ### 5. Verifique o status
 ```bash
 docker compose logs -f
 ```
 
-### 6. ConfiguraêÂ§êÂ£o pêÂ³s-instalaêÂ§êÂ£o
+### 6. Configuração pós-instalação
 
 Depois que o container estiver rodando, configure seu Clawdbot:
 
@@ -170,12 +164,12 @@ docker compose exec clawdbot clawdbot status
 
 | Comando | O que faz |
 |---------|-----------|
-| `clawdbot configure` | Wizard interativo ê¢â¬â configura API keys, canais (Telegram, WhatsApp, etc.), preferêÂªncias de modelo |
-| `clawdbot doctor --fix` | Auto-detecta e corrige problemas de config (ex: Telegram configurado mas nêÂ£o habilitado) |
-| `clawdbot doctor` | Mesma verificaêÂ§êÂ£o, mas sêÂ³ **mostra** os problemas sem corrigir |
+| `clawdbot configure` | Wizard interativo — configura API keys, canais (Telegram, WhatsApp, etc.), preferências de modelo |
+| `clawdbot doctor --fix` | Auto-detecta e corrige problemas de config (ex: Telegram configurado mas não habilitado) |
+| `clawdbot doctor` | Mesma verificação, mas só **mostra** os problemas sem corrigir |
 | `clawdbot status` | Mostra status do gateway, canais conectados, info do modelo |
 
-## ConfiguraêÂ§êÂ£o do Telegram
+## Configuração do Telegram
 
 1. Crie um bot com o [@BotFather](https://t.me/BotFather)
 2. Adicione o token no `.env`:
@@ -183,32 +177,32 @@ docker compose exec clawdbot clawdbot status
    TELEGRAM_BOT_TOKEN=123456:ABC-your-token
    ```
 3. Reinicie: `docker compose restart`
-4. Mande uma mensagem pro seu bot ê¢â¬â ele vai te dar um cêÂ³digo de pareamento
+4. Mande uma mensagem pro seu bot — ele vai te dar um código de pareamento
 5. Aprove dentro do container:
    ```bash
    docker compose exec clawdbot clawdbot pairing approve telegram <code>
    ```
 
-## SeguranêÂ§a
+## Segurança
 
-Este setup implementa 7 de 10 medidas de hardening de seguranêÂ§a automaticamente. Veja [SECURITY.md](SECURITY.md) para o checklist completo e passos manuais.
+Este setup implementa 7 de 10 medidas de hardening de segurança automaticamente. Veja [SECURITY.md](SECURITY.md) para o checklist completo e passos manuais.
 
-### PadrêÂµes principais:
+### Padrões principais:
 - Gateway faz bind apenas em `127.0.0.1`
-- PolêÂ­tica de DM requer aprovaêÂ§êÂ£o de pareamento
-- Arquivos de config têÂªm `chmod 600`
-- Container roda como nêÂ£o-root
-- Logging e diagnêÂ³sticos habilitados
+- Política de DM requer aprovação de pareamento
+- Arquivos de config têm `chmod 600`
+- Container roda como não-root
+- Logging e diagnósticos habilitados
 
 ## Volumes
 
 | Volume | Finalidade |
 |--------|------------|
-| `clawdbot-data` | Dados de config e sessêÂ£o |
-| `clawdbot-workspace` | Workspace do agente (AGENTS.md, memêÂ³ria, etc) |
+| `clawdbot-data` | Dados de config e sessão |
+| `clawdbot-workspace` | Workspace do agente (AGENTS.md, memória, etc) |
 | `clawdbot-logs` | Arquivos de log (`/home/clawdbot/logs`) |
 
-## Comandos êÅ¡teis
+## Comandos Úteis
 
 ```bash
 # View logs
@@ -230,7 +224,7 @@ docker compose exec clawdbot clawdbot status
 
 ## Isolamento de Rede
 
-Por padrêÂ£o, o container tem acesso êÂ  internet (necessêÂ¡rio pras chamadas de API). Para isolamento total:
+Por padrão, o container tem acesso à internet (necessário pras chamadas de API). Para isolamento total:
 
 ```yaml
 # In docker-compose.yml, change:
@@ -239,44 +233,44 @@ networks:
     internal: true  # No internet access
 ```
 
-ê¢Å¡Â ê¯Â¸Â Isso bloqueia chamadas de API pra Anthropic/OpenAI. Use apenas se vocêÂª tiver um setup de modelo local.
+⚠️ Isso bloqueia chamadas de API pra Anthropic/OpenAI. Use apenas se você tiver um setup de modelo local.
 
 ## Canais de Acesso
 
-MêÂºltiplas formas de interagir com seu Clawdbot de qualquer lugar:
+Múltiplas formas de interagir com seu Clawdbot de qualquer lugar:
 
-| Canal | Tipo | Acesso | ConfiguraêÂ§êÂ£o |
+| Canal | Tipo | Acesso | Configuração |
 |-------|------|--------|--------------|
-| ê°Å¸âÂ± **Telegram** | Mensageiro | Qualquer lugar (mobile/desktop) | Crie um bot via [@BotFather](https://t.me/BotFather) |
-| ê°Å¸âÂ² **WhatsApp** | Mensageiro | Qualquer lugar (mobile/desktop) | Vincule via QR code (`clawdbot channels login`) |
-| ê°Å¸âÂ¬ **Webchat** | Interface Web | Rede local / VPN | Integrado, roda na porta do gateway |
-| ê°Å¸ÅÂ **Webchat (pêÂºblico)** | Interface Web | Qualquer lugar | Proxy reverso Nginx + certificado SSL |
-| ê°Å¸ââ **Tailscale** | VPN | Qualquer lugar (zero-trust) | Instale Tailscale no servidor + dispositivos |
-| ê°Å¸âÅ **Discord** | Mensageiro | Qualquer lugar | Crie um bot via Discord Developer Portal |
-| ê°Å¸âÂ¼ **Slack** | Mensageiro | Qualquer lugar | Crie um Slack app + bot token |
-| ê°Å¸âÂµ **Signal** | Mensageiro | Qualquer lugar | Signal CLI ou dispositivo vinculado |
-| ê°Å¸Å¸Â¢ **Matrix** | Mensageiro | Qualquer lugar | Homeserver Matrix + conta de bot |
+| 📱 **Telegram** | Mensageiro | Qualquer lugar (mobile/desktop) | Crie um bot via [@BotFather](https://t.me/BotFather) |
+| 📲 **WhatsApp** | Mensageiro | Qualquer lugar (mobile/desktop) | Vincule via QR code (`clawdbot channels login`) |
+| 💬 **Webchat** | Interface Web | Rede local / VPN | Integrado, roda na porta do gateway |
+| 🌐 **Webchat (público)** | Interface Web | Qualquer lugar | Proxy reverso Nginx + certificado SSL |
+| 🔒 **Tailscale** | VPN | Qualquer lugar (zero-trust) | Instale Tailscale no servidor + dispositivos |
+| 💜 **Discord** | Mensageiro | Qualquer lugar | Crie um bot via Discord Developer Portal |
+| 💼 **Slack** | Mensageiro | Qualquer lugar | Crie um Slack app + bot token |
+| 🔵 **Signal** | Mensageiro | Qualquer lugar | Signal CLI ou dispositivo vinculado |
+| 🟢 **Matrix** | Mensageiro | Qualquer lugar | Homeserver Matrix + conta de bot |
 
 ### Qual devo usar?
 
-**Setup mais simples:** Telegram ê¢â¬â um bot token e pronto.
+**Setup mais simples:** Telegram — um bot token e pronto.
 
 **Mais privado:** Signal ou Tailscale + Webchat.
 
-**Acesso de qualquer lugar sem apps extras:** Telegram + WhatsApp (vocêÂª jêÂ¡ tem eles no celular).
+**Acesso de qualquer lugar sem apps extras:** Telegram + WhatsApp (você já tem eles no celular).
 
 **Melhor pra times/trabalho:** Slack ou Discord.
 
-**Acesso remoto mais seguro ao Webchat:** Tailscale ê¢â¬â VPN zero-trust, sem portas abertas, funciona de qualquer rede.
+**Acesso remoto mais seguro ao Webchat:** Tailscale — VPN zero-trust, sem portas abertas, funciona de qualquer rede.
 
 ### Multi-canal
-VocêÂª pode habilitar **mêÂºltiplos canais simultaneamente**. Todos os canais compartilham o mesmo agente, memêÂ³ria e workspace. Mensagens de qualquer canal chegam no mesmo assistente.
+Você pode habilitar **múltiplos canais simultaneamente**. Todos os canais compartilham o mesmo agente, memória e workspace. Mensagens de qualquer canal chegam no mesmo assistente.
 
-ê¢Å¡Â ê¯Â¸Â **Mensagens entre canais sêÂ£o restritas** por design ê¢â¬â o bot nêÂ£o vaza dados entre canais.
+⚠️ **Mensagens entre canais são restritas** por design — o bot não vaza dados entre canais.
 
 ## Acesso ao Webchat (Remoto)
 
-O gateway faz bind em `127.0.0.1` (loopback). Para acessar o Webchat de outra mêÂ¡quina, use um **têÂºnel SSH**:
+O gateway faz bind em `127.0.0.1` (loopback). Para acessar o Webchat de outra máquina, use um **túnel SSH**:
 
 ```bash
 # On your local machine (PC/Mac):
@@ -288,14 +282,14 @@ Depois abra no seu navegador:
 http://127.0.0.1:18789/chat
 ```
 
-Essa êÂ© a forma mais segura de acessar a interface web remotamente ê¢â¬â sem portas expostas, criptografado via SSH.
+Essa é a forma mais segura de acessar a interface web remotamente — sem portas expostas, criptografado via SSH.
 
-## WhatsApp: Dicas para NêÂºmero Pessoal
+## WhatsApp: Dicas para Número Pessoal
 
-Se vocêÂª usar seu **nêÂºmero pessoal do WhatsApp** (modo self-chat), fique atento:
+Se você usar seu **número pessoal do WhatsApp** (modo self-chat), fique atento:
 
-- ê¢Å¡Â ê¯Â¸Â Por padrêÂ£o, qualquer pessoa que te mandar mensagem pode receber uma resposta de cêÂ³digo de pareamento do bot
-- ê¢Åâ¦ **SoluêÂ§êÂ£o:** Defina `dmPolicy: allowlist` com apenas seu nêÂºmero pra evitar isso:
+- ⚠️ Por padrão, qualquer pessoa que te mandar mensagem pode receber uma resposta de código de pareamento do bot
+- ✅ **Solução:** Defina `dmPolicy: allowlist` com apenas seu número pra evitar isso:
 ```json
 {
   "channels": {
@@ -307,36 +301,36 @@ Se vocêÂª usar seu **nêÂºmero pessoal do WhatsApp** (modo self-chat), 
   }
 }
 ```
-- ê°Å¸ââ **Recomendado:** Migre pra um **nêÂºmero dedicado** o mais rêÂ¡pido possêÂ­vel pra um setup mais limpo
+- 🔄 **Recomendado:** Migre pra um **número dedicado** o mais rápido possível pra um setup mais limpo
 
 ## Ferramentas e Skills Recomendadas
 
 Turbine seu Clawdbot com essas ferramentas adicionais:
 
-### ê°Å¸âºÂ  Ferramentas CLI
+### 🛠 Ferramentas CLI
 
-| Ferramenta | InstalaêÂ§êÂ£o | Finalidade |
+| Ferramenta | Instalação | Finalidade |
 |------------|------------|------------|
-| [Codex CLI](https://github.com/openai/codex) | `npm i -g @openai/codex` | Agente de cêÂ³digo IA (OpenAI) |
-| [agent-browser](https://github.com/vercel-labs/agent-browser) | `npm i -g agent-browser` | AutomaêÂ§êÂ£o de navegador headless pra agentes IA |
-| FFmpeg | `apt install ffmpeg` | Processamento de êÂ¡udio/vêÂ­deo |
-| Faster Whisper | `pip install faster-whisper` | TranscriêÂ§êÂ£o de êÂ¡udio local |
+| [Codex CLI](https://github.com/openai/codex) | `npm i -g @openai/codex` | Agente de código IA (OpenAI) |
+| [agent-browser](https://github.com/vercel-labs/agent-browser) | `npm i -g agent-browser` | Automação de navegador headless pra agentes IA |
+| FFmpeg | `apt install ffmpeg` | Processamento de áudio/vídeo |
+| Faster Whisper | `pip install faster-whisper` | Transcrição de áudio local |
 
-### ê°Å¸Å½Â¨ ServiêÂ§os de API
+### 🎨 Serviços de API
 
-| ServiêÂ§o | Finalidade | PreêÂ§o |
+| Serviço | Finalidade | Preço |
 |---------|------------|-------|
-| [OpenRouter](https://openrouter.ai) | Gateway pra mêÂºltiplos LLMs (modelos gratuitos disponêÂ­veis) | Tier gratuito + pay-per-use |
-| [Kie.ai](https://kie.ai) | GeraêÂ§êÂ£o de imagem, vêÂ­deo e mêÂºsica (Veo 3.1, Flux, Suno) | CrêÂ©ditos |
+| [OpenRouter](https://openrouter.ai) | Gateway pra múltiplos LLMs (modelos gratuitos disponíveis) | Tier gratuito + pay-per-use |
+| [Kie.ai](https://kie.ai) | Geração de imagem, vídeo e música (Veo 3.1, Flux, Suno) | Créditos |
 | [ElevenLabs](https://elevenlabs.io) | Text-to-speech (vozes realistas) | Tier gratuito + pago |
-| [Gamma](https://gamma.app) | ApresentaêÂ§êÂµes e documentos com IA | Tier gratuito + pago |
-| [HeyGen](https://heygen.com) | Avatares de vêÂ­deo com IA | CrêÂ©ditos |
+| [Gamma](https://gamma.app) | Apresentações e documentos com IA | Tier gratuito + pago |
+| [HeyGen](https://heygen.com) | Avatares de vídeo com IA | Créditos |
 
-### ê°Å¸âÅ¡ Skills (para Codex / Claude Code)
+### 📚 Skills (para Codex / Claude Code)
 
-| Skill | InstalaêÂ§êÂ£o | Finalidade |
+| Skill | Instalação | Finalidade |
 |-------|------------|------------|
-| [Remotion Skills](https://github.com/linnoff88-dev/remotion-skills) | Copie para `.codex/skills/` | Crie vêÂ­deos programaticamente com React |
+| [Remotion Skills](https://github.com/linnoff88-dev/remotion-skills) | Copie para `.codex/skills/` | Crie vídeos programaticamente com React |
 
 ```bash
 # Install Remotion Skills for Codex
@@ -345,15 +339,15 @@ mkdir -p .codex/skills
 cp -r /tmp/remotion-skills/skills/remotion .codex/skills/
 ```
 
-### ê°Å¸Â¤â OrganizaêÂ§êÂ£o de LLMs
+### 🤖 Organização de LLMs
 
-EstratêÂ©gia recomendada de modelos:
+Estratégia recomendada de modelos:
 
 | Modelo | Provedor | Caso de Uso | Custo |
 |--------|----------|-------------|-------|
 | Claude Opus 4.5 | Anthropic Max | Assistente principal (conversas, tarefas) | Plano mensal |
-| gpt-5.2-codex | OpenAI ChatGPT Team | GeraêÂ§êÂ£o de cêÂ³digo (prioridade) | Plano mensal |
-| Modelos gratuitos | OpenRouter | Sub-agentes, tarefas secundêÂ¡rias | Gratuito |
+| gpt-5.2-codex | OpenAI ChatGPT Team | Geração de código (prioridade) | Plano mensal |
+| Modelos gratuitos | OpenRouter | Sub-agentes, tarefas secundárias | Gratuito |
 
 **Modelos gratuitos no OpenRouter:** DeepSeek R1, Llama 3.1 405B, Llama 3.3 70B, Gemini 2.0 Flash, Qwen3 Coder
 
@@ -363,54 +357,47 @@ EstratêÂ©gia recomendada de modelos:
 - Docker Compose v2+
 - Pelo menos 2GB de RAM (4GB recomendado com Whisper)
 
-## SoluêÂ§êÂ£o de Problemas
+## Solução de Problemas
 
 ### Windows
 
-| Erro | Causa | SoluêÂ§êÂ£o |
+| Erro | Causa | Solução |
 |------|-------|---------|
-| `open //./pipe/dockerDesktopLinuxEngine: O sistema nêÂ£o pode encontrar o arquivo` | Docker Desktop nêÂ£o estêÂ¡ rodando | Abra o Docker Desktop e aguarde ele iniciar |
+| `open //./pipe/dockerDesktopLinuxEngine: O sistema não pode encontrar o arquivo` | Docker Desktop não está rodando | Abra o Docker Desktop e aguarde ele iniciar |
 | `.env not found` | Arquivo de config faltando | Execute `copy .env.example .env` e edite com `notepad .env` |
-| `the attribute version is obsolete` | Formato antigo do docker-compose | Ignore (inofensivo) ou atualize pra versêÂ£o mais recente do docker-clawdbot |
-| `WSL docker-desktop Stopped` | WSL nêÂ£o iniciou | Abra o Docker Desktop ê¢â¬â ele inicia o WSL automaticamente |
-| Build trava ou falha | RAM insuficiente | Garanta pelo menos 4GB alocados pro Docker (Settings ê¢â â Resources) |
+| `the attribute version is obsolete` | Formato antigo do docker-compose | Ignore (inofensivo) ou atualize pra versão mais recente do docker-clawdbot |
+| `WSL docker-desktop Stopped` | WSL não iniciou | Abra o Docker Desktop — ele inicia o WSL automaticamente |
+| Build trava ou falha | RAM insuficiente | Garanta pelo menos 4GB alocados pro Docker (Settings → Resources) |
 
 ### Linux / Mac
 
-| Erro | Causa | SoluêÂ§êÂ£o |
+| Erro | Causa | Solução |
 |------|-------|---------|
-| `permission denied` | NêÂ£o estêÂ¡ no grupo docker | Execute `sudo usermod -aG docker $USER` e depois faêÂ§a logout/login |
-| `port already in use` | Outro serviêÂ§o na porta 18789 | Mude a porta no `docker-compose.yml` ou pare o outro serviêÂ§o |
+| `permission denied` | Não está no grupo docker | Execute `sudo usermod -aG docker $USER` e depois faça logout/login |
+| `port already in use` | Outro serviço na porta 18789 | Mude a porta no `docker-compose.yml` ou pare o outro serviço |
 | `no space left on device` | Disco cheio | Execute `docker system prune -a` pra limpar imagens antigas |
 
 ### Docker / Container
 
-| Erro | Causa | SoluêÂ§êÂ£o |
+| Erro | Causa | Solução |
 |------|-------|---------|
-| `exec entrypoint.sh: no such file or directory` | Finais de linha CRLF do Windows | Isso êÂ© corrigido automaticamente pelo `.gitattributes` e o Dockerfile. Se ainda acontecer: `git config core.autocrlf input` e clone novamente. Ou abra `entrypoint.sh` no VS Code, mude CRLF ê¢â â LF (canto inferior direito), salve, rebuild. |
-| `error: unknown option '--foreground'` | Dockerfile antigo usando comando errado | Atualize o Dockerfile ê¢â¬â CMD deve ser `["clawdbot", "gateway", "run"]` (nêÂ£o `start --foreground`) |
-| `npm error: spawn git ENOENT` | Git nêÂ£o instalado na imagem | Adicione `git` na linha `apt-get install` do Dockerfile |
-| Container reiniciando em loop | Verifique `docker logs clawdbot` pro erro especêÂ­fico | Veja os erros acima |
+| `exec entrypoint.sh: no such file or directory` | Finais de linha CRLF do Windows | Isso é corrigido automaticamente pelo `.gitattributes` e o Dockerfile. Se ainda acontecer: `git config core.autocrlf input` e clone novamente. Ou abra `entrypoint.sh` no VS Code, mude CRLF → LF (canto inferior direito), salve, rebuild. |
+| `error: unknown option '--foreground'` | Dockerfile antigo usando comando errado | Atualize o Dockerfile — CMD deve ser `["clawdbot", "gateway", "run"]` (não `start --foreground`) |
+| `npm error: spawn git ENOENT` | Git não instalado na imagem | Adicione `git` na linha `apt-get install` do Dockerfile |
+| Container reiniciando em loop | Verifique `docker logs clawdbot` pro erro específico | Veja os erros acima |
 
 ### Geral
 
-| Erro | SoluêÂ§êÂ£o |
+| Erro | Solução |
 |------|---------|
-| Bot nêÂ£o responde | Verifique os logs: `docker compose logs -f` |
-| Erros de API | Verifique se as API keys no `.env` estêÂ£o corretas |
-| NêÂ£o consegue acessar o Webchat | Use têÂºnel SSH: `ssh -L 18789:localhost:18789 user@server` |
+| Bot não responde | Verifique os logs: `docker compose logs -f` |
+| Erros de API | Verifique se as API keys no `.env` estão corretas |
+| Não consegue acessar o Webchat | Use túnel SSH: `ssh -L 18789:localhost:18789 user@server` |
 
 ## Contribuindo
 
-PRs sêÂ£o bem-vindas! Por favor siga o checklist de seguranêÂ§a em [SECURITY.md](SECURITY.md).
+PRs são bem-vindas! Por favor siga o checklist de segurança em [SECURITY.md](SECURITY.md).
 
-## LicenêÂ§a
+## Licença
 
 MIT
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
