@@ -1,112 +1,56 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>arckhe-docker-clawdbot — ARCKHÉ AI</title>
-<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-docker-clawdbot/capa/favicon.ico" type="image/x-icon">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
-.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
-.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
-.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
-.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
-.nav a:hover{border-color:#6C67BD;color:#6C67BD}
-.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
-.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
-.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
-.wrap p{margin:.8rem 0}
-.wrap strong{color:#AA85B1}
-.wrap a{color:#697B93}
-.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
-.wrap li{margin:.4rem 0}
-pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
-code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
-th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
-td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
-img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
-.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
-.rodape a{color:#697B93}
-</style>
-</head>
-<body>
-<div class="hero"><h1>arckhe-docker-clawdbot</h1><p>&gt; # ⚠️ Clawdbot está sendo renomeado para Moltbot</p></div>
-<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-docker-clawdbot/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-docker-clawdbot/guia/">Guia</a></div>
-<div class="wrap">
-<p></p></p>
-<p>> # ⚠️ Clawdbot está sendo renomeado para <strong>Moltbot</strong></p>
-<p>></p>
-<p>> Estamos trabalhando em uma versão atualizada. Quando estiver estável, o novo repositório será disponibilizado para migração.</p>
-<p>></p>
-<p>> <strong>Enquanto isso, continue usando este repositório (docker-clawdbot) normalmente.</strong></p>
-<p>---</p>
-<p></p></p>
-<h1>🦞 Docker Clawdbot</h1>
-<p>Setup Docker para <a href="https://docs.clawd.bot">Clawdbot</a> — assistente pessoal de IA com hardening de segurança pronto pra usar.</p>
-<p></p></p>
-<h2>Funcionalidades</h2>
-<ul>
-<li>🔒 <strong>Segurança reforçada</strong> — segue o <a href="SECURITY.md">Top 10 Security Checklist</a></li>
-<li>🐳 <strong>Setup com um comando</strong> — <code>docker compose up -d</code></li>
-<li>🔐 <strong>Secrets via variáveis de ambiente</strong> — sem credenciais em texto puro</li>
-<li>👤 <strong>Container não-root</strong> — roda como usuário sem privilégios</li>
-<li>📝 <strong>Logging habilitado</strong> — trilha de auditoria por padrão</li>
-<li>📱 <strong>Pronto pra Telegram</strong> — só adicionar o token do bot</li>
-<li>🎙️ <strong>Transcrição de áudio</strong> — Faster Whisper incluso (opcional)</li>
-<li>🪟 <strong>Compatível com Windows</strong> — <code>.gitattributes</code> força finais LF, Dockerfile corrige CRLF</li>
-</ul>
-<h2>Início Rápido</h2>
-<h3>Pré-requisitos</h3>
-<table>
-<tr><th>Plataforma</th><th>Requisito</th><th>Instalação</th></tr>
-<tr><th>**Windows**</th><th>Docker Desktop</th><th>[docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop/)</th></tr>
-<tr><th>**Windows**</th><th>Git</th><th>[git-scm.com](https://git-scm.com/download/win)</th></tr>
-<tr><th>**Mac**</th><th>Docker Desktop</th><th>[docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop/)</th></tr>
-<tr><th>**Linux**</th><th>Docker Engine + Compose</th><th>`curl -fsSL https://get.docker.com \</th><th>sh`</th></tr>
-</table>
-<p>> ⚠️ <strong>Usuários Windows:</strong> Certifique-se de que o <strong>Docker Desktop está rodando</strong> antes de continuar. Verifique o ícone do Docker na bandeja do sistema. Se o WSL mostrar <code>docker-desktop Stopped</code>, abra o Docker Desktop e aguarde ele iniciar.</p>
-<h3>1. Clone o repo</h3>
-<p><strong>Linux / Mac:</strong></p>
-<pre>
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>arckhe-docker-clawdbot — ARCKHÉ AI</title> <link rel="icon" href="https://linnoff88-dev.github.io/arckhe-docker-clawdbot/capa/favicon.ico" type="image/x-icon"> <style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6c67bd,#697b93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.hero p{color:#aa85b1;margin:1rem auto;max-width:700px}.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}.nav a{color:#697b93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}.nav a:hover{border-color:#6c67bd;color:#6c67bd}.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}.wrap h2{color:#6c67bd;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}.wrap h3{color:#aa85b1;font-size:1.05rem;margin:1rem 0 .5rem}.wrap p{margin:.8rem 0}.wrap strong{color:#aa85b1}.wrap a{color:#697b93}.wrap ol,.wrap ul{margin:.8rem 0 .8rem 1.3rem}.wrap li{margin:.4rem 0}pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#aa85b1;font-size:.9em}table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}th{background:#14141f;color:#6c67bd;text-align:left;padding:.6rem;border:1px solid #26263a}td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}.rodape a{color:#697b93}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <div class="hero"><h1>arckhe-docker-clawdbot</h1><p>&gt; # ⚠️ Clawdbot está sendo renomeado para Moltbot</p></div> <div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-docker-clawdbot/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-docker-clawdbot/guia/">Guia</a></div> <div class="wrap"> <p></p><p></p> <p>> # ⚠️ Clawdbot está sendo renomeado para <strong>Moltbot</strong></p> <p>></p> <p>> Estamos trabalhando em uma versão atualizada. Quando estiver estável, o novo repositório será disponibilizado para migração.</p> <p>></p> <p>> <strong>Enquanto isso, continue usando este repositório (docker-clawdbot) normalmente.</strong></p> <p>---</p> <p></p><p></p> <h1>🦞 Docker Clawdbot</h1> <p>Setup Docker para <a href="https://docs.clawd.bot">Clawdbot</a> — assistente pessoal de IA com hardening de segurança pronto pra usar.</p> <p></p><p></p> <h2>Funcionalidades</h2> <ul> <li>🔒 <strong>Segurança reforçada</strong> — segue o <a href="SECURITY.md">Top 10 Security Checklist</a></li> <li>🐳 <strong>Setup com um comando</strong> — <code>docker compose up -d</code></li> <li>🔐 <strong>Secrets via variáveis de ambiente</strong> — sem credenciais em texto puro</li> <li>👤 <strong>Container não-root</strong> — roda como usuário sem privilégios</li> <li>📝 <strong>Logging habilitado</strong> — trilha de auditoria por padrão</li> <li>📱 <strong>Pronto pra Telegram</strong> — só adicionar o token do bot</li> <li>🎙️ <strong>Transcrição de áudio</strong> — Faster Whisper incluso (opcional)</li> <li>🪟 <strong>Compatível com Windows</strong> — <code>.gitattributes</code> força finais LF, Dockerfile corrige CRLF</li> </ul> <h2>Início Rápido</h2> <h3>Pré-requisitos</h3> <table> <tr><th>Plataforma</th><th>Requisito</th><th>Instalação</th></tr> <tr><th>**Windows**</th><th>Docker Desktop</th><th>[docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop/)</th></tr> <tr><th>**Windows**</th><th>Git</th><th>[git-scm.com](https://git-scm.com/download/win)</th></tr> <tr><th>**Mac**</th><th>Docker Desktop</th><th>[docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop/)</th></tr> <tr><th>**Linux**</th><th>Docker Engine + Compose</th><th>`curl -fsSL https://get.docker.com \</th><th>sh`</th></tr> </table> <p>> ⚠️ <strong>Usuários Windows:</strong> Certifique-se de que o <strong>Docker Desktop está rodando</strong> antes de continuar. Verifique o ícone do Docker na bandeja do sistema. Se o WSL mostrar <code>docker-desktop Stopped</code>, abra o Docker Desktop e aguarde ele iniciar.</p> <h3>1. Clone o repo</h3> <p><strong>Linux / Mac:</strong></p> <pre>
 git clone https://github.com/linnoff88-dev/arckhe-docker-clawdbot.git
 cd docker-clawdbot
-</pre>
-<p><strong>Windows (CMD ou PowerShell):</strong></p>
-<pre>
+</pre> <p><strong>Windows (CMD ou PowerShell):</strong></p> <pre>
 git clone https://github.com/linnoff88-dev/arckhe-docker-clawdbot.git
 cd docker-clawdbot
-</pre>
-<h3>2. Configure o ambiente</h3>
-<p><strong>Linux / Mac:</strong></p>
-<pre>
+</pre> <h3>2. Configure o ambiente</h3> <p><strong>Linux / Mac:</strong></p> <pre>
 cp .env.example .env
 nano .env  # Fill in your API keys
-</pre>
-<p><strong>Windows (CMD):</strong></p>
-<pre>
+</pre> <p><strong>Windows (CMD):</strong></p> <pre>
 copy .env.example .env
 notepad .env
-</pre>
-<p><strong>Windows (PowerShell):</strong></p>
-<pre>
+</pre> <p><strong>Windows (PowerShell):</strong></p> <pre>
 Copy-Item .env.example .env
 notepad .env
-</pre>
-<p>> ⚠️ <strong>Importante:</strong> Você DEVE criar E editar o arquivo <code>.env</code> antes de rodar <code>docker compose up</code>.</p>
-<p>Abra o arquivo <code>.env</code> e substitua os valores placeholder pelas suas chaves reais:</p>
-<pre>
+</pre> <p>> ⚠️ <strong>Importante:</strong> Você DEVE criar E editar o arquivo <code>.env</code> antes de rodar <code>docker compose up</code>.</p> <p>Abra o arquivo <code>.env</code> e substitua os valores placeholder pelas suas chaves reais:</p> <pre>
 # ❌ ERRADO (placeholder — não vai funcionar):
 ANTHROPIC_API_KEY=sk-ant-your-key-here
 
 # ✅ CERTO (sua chave real):
 ANTHROPIC_API_KEY=sk-ant-abc123-your-actual-key
-</pre>
-<p><strong>Mínimo pra começar:</strong> Você precisa de pelo menos uma chave de provedor LLM (veja a tabela acima) e um token de gateway.</p>
-<p>Pra gerar um token de gateway seguro:</p>
-<pre>
+</pre> <p><strong>Mínimo pra começar:</strong> Você precisa de pelo menos uma chave de provedor LLM (veja a tabela acima) e um token de gateway.</p> <p>Pra gerar um token de gateway seguro:</p> <pre>
 # Linux / Mac:
 openssl rand -hex 24
 
@@ -114,45 +58,13 @@ openssl rand -hex 24
 -join ((1..48) | ForEach-Object { &#x27;{0:x}&#x27; -f (Get-Random -Max 16) })
 
 # Or just use any long random string (at least 24 characters)
-</pre>
-<p><strong>Obrigatórios:</strong></p>
-<ul>
-<li><code>GATEWAY_AUTH_TOKEN</code> — gere com <code>openssl rand -hex 24</code></li>
-<li><strong>Um provedor LLM</strong> (escolha um ou mais):</li>
-</ul>
-<table>
-<tr><th>Provedor</th><th>Variável de Ambiente</th><th>Obter Chave</th></tr>
-<tr><th>Anthropic (Claude)</th><th>`ANTHROPIC_API_KEY`</th><th>[console.anthropic.com](https://console.anthropic.com/)</th></tr>
-<tr><th>OpenAI (GPT)</th><th>`OPENAI_API_KEY`</th><th>[platform.openai.com](https://platform.openai.com/api-keys)</th></tr>
-<tr><th>OpenRouter (multi-modelo)</th><th>`OPENROUTER_API_KEY`</th><th>[openrouter.ai](https://openrouter.ai/)</th></tr>
-<tr><th>Google (Gemini)</th><th>`GOOGLE_API_KEY`</th><th>[ai.google.dev](https://ai.google.dev/)</th></tr>
-</table>
-<p>> 💡 <strong>Dica:</strong> O OpenRouter dá acesso a múltiplos modelos (Claude, GPT, Llama, Gemini) com uma única API key — incluindo modelos gratuitos.</p>
-<p><strong>Opcionais:</strong></p>
-<ul>
-<li><code>TELEGRAM_BOT_TOKEN</code> — pegue com o <a href="https://t.me/BotFather">@BotFather</a></li>
-<li><code>BRAVE_API_KEY</code> — para busca na web</li>
-</ul>
-<h3>3. Build e execução</h3>
-<pre>
+</pre> <p><strong>Obrigatórios:</strong></p> <ul> <li><code>GATEWAY_AUTH_TOKEN</code> — gere com <code>openssl rand -hex 24</code></li> <li><strong>Um provedor LLM</strong> (escolha um ou mais):</li> </ul> <table> <tr><th>Provedor</th><th>Variável de Ambiente</th><th>Obter Chave</th></tr> <tr><th>Anthropic (Claude)</th><th>`ANTHROPIC_API_KEY`</th><th>[console.anthropic.com](https://console.anthropic.com/)</th></tr> <tr><th>OpenAI (GPT)</th><th>`OPENAI_API_KEY`</th><th>[platform.openai.com](https://platform.openai.com/api-keys)</th></tr> <tr><th>OpenRouter (multi-modelo)</th><th>`OPENROUTER_API_KEY`</th><th>[openrouter.ai](https://openrouter.ai/)</th></tr> <tr><th>Google (Gemini)</th><th>`GOOGLE_API_KEY`</th><th>[ai.google.dev](https://ai.google.dev/)</th></tr> </table> <p>> 💡 <strong>Dica:</strong> O OpenRouter dá acesso a múltiplos modelos (Claude, GPT, Llama, Gemini) com uma única API key — incluindo modelos gratuitos.</p> <p><strong>Opcionais:</strong></p> <ul> <li><code>TELEGRAM_BOT_TOKEN</code> — pegue com o <a href="https://t.me/BotFather">@BotFather</a></li> <li><code>BRAVE_API_KEY</code> — para busca na web</li> </ul> <h3>3. Build e execução</h3> <pre>
 docker compose up -d
-</pre>
-<p>> 💡 <strong>Primeira execução</strong> leva alguns minutos pra fazer o build da imagem (baixa Node.js, FFmpeg, etc). As execuções seguintes são instantâneas.</p>
-<p>> ⚠️ <strong>Erro no Windows "pipe/dockerDesktopLinuxEngine"?</strong> O Docker Desktop não está rodando. Abra ele pelo menu Iniciar e aguarde até mostrar "Docker is running", depois tente novamente.</p>
-<h3>4. Acesse o Webchat</h3>
-<p>Abra no seu navegador:</p>
-<pre>
+</pre> <p>> 💡 <strong>Primeira execução</strong> leva alguns minutos pra fazer o build da imagem (baixa Node.js, FFmpeg, etc). As execuções seguintes são instantâneas.</p> <p>> ⚠️ <strong>Erro no Windows "pipe/dockerDesktopLinuxEngine"?</strong> O Docker Desktop não está rodando. Abra ele pelo menu Iniciar e aguarde até mostrar "Docker is running", depois tente novamente.</p> <h3>4. Acesse o Webchat</h3> <p>Abra no seu navegador:</p> <pre>
 http://localhost:18789/chat
-</pre>
-<p>Quando solicitado, insira seu <code>GATEWAY_AUTH_TOKEN</code> do arquivo <code>.env</code> para autenticar.</p>
-<p>> 💡 <strong>Dica:</strong> Você também pode acessar diretamente com: <code>http://localhost:18789/?token=SEU_TOKEN</code></p>
-<h3>5. Verifique o status</h3>
-<pre>
+</pre> <p>Quando solicitado, insira seu <code>GATEWAY_AUTH_TOKEN</code> do arquivo <code>.env</code> para autenticar.</p> <p>> 💡 <strong>Dica:</strong> Você também pode acessar diretamente com: <code>http://localhost:18789/?token=SEU_TOKEN</code></p> <h3>5. Verifique o status</h3> <pre>
 docker compose logs -f
-</pre>
-<h3>6. Configuração pós-instalação</h3>
-<p>Depois que o container estiver rodando, configure seu Clawdbot:</p>
-<pre>
+</pre> <h3>6. Configuração pós-instalação</h3> <p>Depois que o container estiver rodando, configure seu Clawdbot:</p> <pre>
 # Run the interactive setup wizard (API keys, channels, preferences)
 docker compose exec -it clawdbot clawdbot configure
 
@@ -161,45 +73,11 @@ docker compose exec -it clawdbot clawdbot doctor --fix
 
 # Check overall health
 docker compose exec clawdbot clawdbot status
-</pre>
-<table>
-<tr><th>Comando</th><th>O que faz</th></tr>
-<tr><th>`clawdbot configure`</th><th>Wizard interativo — configura API keys, canais (Telegram, WhatsApp, etc.), preferências de modelo</th></tr>
-<tr><th>`clawdbot doctor --fix`</th><th>Auto-detecta e corrige problemas de config (ex: Telegram configurado mas não habilitado)</th></tr>
-<tr><th>`clawdbot doctor`</th><th>Mesma verificação, mas só **mostra** os problemas sem corrigir</th></tr>
-<tr><th>`clawdbot status`</th><th>Mostra status do gateway, canais conectados, info do modelo</th></tr>
-</table>
-<h2>Configuração do Telegram</h2>
-<p>1. Crie um bot com o <a href="https://t.me/BotFather">@BotFather</a></p>
-<p>2. Adicione o token no <code>.env</code>:</p>
-<pre>
+</pre> <table> <tr><th>Comando</th><th>O que faz</th></tr> <tr><th>`clawdbot configure`</th><th>Wizard interativo — configura API keys, canais (Telegram, WhatsApp, etc.), preferências de modelo</th></tr> <tr><th>`clawdbot doctor --fix`</th><th>Auto-detecta e corrige problemas de config (ex: Telegram configurado mas não habilitado)</th></tr> <tr><th>`clawdbot doctor`</th><th>Mesma verificação, mas só **mostra** os problemas sem corrigir</th></tr> <tr><th>`clawdbot status`</th><th>Mostra status do gateway, canais conectados, info do modelo</th></tr> </table> <h2>Configuração do Telegram</h2> <p>1. Crie um bot com o <a href="https://t.me/BotFather">@BotFather</a></p> <p>2. Adicione o token no <code>.env</code>:</p> <pre>
    TELEGRAM_BOT_TOKEN=123456:ABC-your-token
-</pre>
-<p>3. Reinicie: <code>docker compose restart</code></p>
-<p>4. Mande uma mensagem pro seu bot — ele vai te dar um código de pareamento</p>
-<p>5. Aprove dentro do container:</p>
-<pre>
+</pre> <p>3. Reinicie: <code>docker compose restart</code></p> <p>4. Mande uma mensagem pro seu bot — ele vai te dar um código de pareamento</p> <p>5. Aprove dentro do container:</p> <pre>
    docker compose exec clawdbot clawdbot pairing approve telegram &lt;code&gt;
-</pre>
-<h2>Segurança</h2>
-<p>Este setup implementa 7 de 10 medidas de hardening de segurança automaticamente. Veja <a href="SECURITY.md">SECURITY.md</a> para o checklist completo e passos manuais.</p>
-<h3>Padrões principais:</h3>
-<ul>
-<li>Gateway faz bind apenas em <code>127.0.0.1</code></li>
-<li>Política de DM requer aprovação de pareamento</li>
-<li>Arquivos de config têm <code>chmod 600</code></li>
-<li>Container roda como não-root</li>
-<li>Logging e diagnósticos habilitados</li>
-</ul>
-<h2>Volumes</h2>
-<table>
-<tr><th>Volume</th><th>Finalidade</th></tr>
-<tr><th>`clawdbot-data`</th><th>Dados de config e sessão</th></tr>
-<tr><th>`clawdbot-workspace`</th><th>Workspace do agente (AGENTS.md, memória, etc)</th></tr>
-<tr><th>`clawdbot-logs`</th><th>Arquivos de log (`/home/clawdbot/logs`)</th></tr>
-</table>
-<h2>Comandos Úteis</h2>
-<pre>
+</pre> <h2>Segurança</h2> <p>Este setup implementa 7 de 10 medidas de hardening de segurança automaticamente. Veja <a href="SECURITY.md">SECURITY.md</a> para o checklist completo e passos manuais.</p> <h3>Padrões principais:</h3> <ul> <li>Gateway faz bind apenas em <code>127.0.0.1</code></li> <li>Política de DM requer aprovação de pareamento</li> <li>Arquivos de config têm <code>chmod 600</code></li> <li>Container roda como não-root</li> <li>Logging e diagnósticos habilitados</li> </ul> <h2>Volumes</h2> <table> <tr><th>Volume</th><th>Finalidade</th></tr> <tr><th>`clawdbot-data`</th><th>Dados de config e sessão</th></tr> <tr><th>`clawdbot-workspace`</th><th>Workspace do agente (AGENTS.md, memória, etc)</th></tr> <tr><th>`clawdbot-logs`</th><th>Arquivos de log (`/home/clawdbot/logs`)</th></tr> </table> <h2>Comandos Úteis</h2> <pre>
 # View logs
 docker compose logs -f
 
@@ -215,57 +93,17 @@ docker compose up -d
 
 # Check clawdbot status
 docker compose exec clawdbot clawdbot status
-</pre>
-<h2>Isolamento de Rede</h2>
-<p>Por padrão, o container tem acesso à internet (necessário pras chamadas de API). Para isolamento total:</p>
-<pre>
+</pre> <h2>Isolamento de Rede</h2> <p>Por padrão, o container tem acesso à internet (necessário pras chamadas de API). Para isolamento total:</p> <pre>
 # In docker-compose.yml, change:
 networks:
   clawdbot-net:
     internal: true  # No internet access
-</pre>
-<p>⚠️ Isso bloqueia chamadas de API pra Anthropic/OpenAI. Use apenas se você tiver um setup de modelo local.</p>
-<h2>Canais de Acesso</h2>
-<p>Múltiplas formas de interagir com seu Clawdbot de qualquer lugar:</p>
-<table>
-<tr><th>Canal</th><th>Tipo</th><th>Acesso</th><th>Configuração</th></tr>
-<tr><th>📱 **Telegram**</th><th>Mensageiro</th><th>Qualquer lugar (mobile/desktop)</th><th>Crie um bot via [@BotFather](https://t.me/BotFather)</th></tr>
-<tr><th>📲 **WhatsApp**</th><th>Mensageiro</th><th>Qualquer lugar (mobile/desktop)</th><th>Vincule via QR code (`clawdbot channels login`)</th></tr>
-<tr><th>💬 **Webchat**</th><th>Interface Web</th><th>Rede local / VPN</th><th>Integrado, roda na porta do gateway</th></tr>
-<tr><th>🌐 **Webchat (público)**</th><th>Interface Web</th><th>Qualquer lugar</th><th>Proxy reverso Nginx + certificado SSL</th></tr>
-<tr><th>🔒 **Tailscale**</th><th>VPN</th><th>Qualquer lugar (zero-trust)</th><th>Instale Tailscale no servidor + dispositivos</th></tr>
-<tr><th>💜 **Discord**</th><th>Mensageiro</th><th>Qualquer lugar</th><th>Crie um bot via Discord Developer Portal</th></tr>
-<tr><th>💼 **Slack**</th><th>Mensageiro</th><th>Qualquer lugar</th><th>Crie um Slack app + bot token</th></tr>
-<tr><th>🔵 **Signal**</th><th>Mensageiro</th><th>Qualquer lugar</th><th>Signal CLI ou dispositivo vinculado</th></tr>
-<tr><th>🟢 **Matrix**</th><th>Mensageiro</th><th>Qualquer lugar</th><th>Homeserver Matrix + conta de bot</th></tr>
-</table>
-<h3>Qual devo usar?</h3>
-<p><strong>Setup mais simples:</strong> Telegram — um bot token e pronto.</p>
-<p><strong>Mais privado:</strong> Signal ou Tailscale + Webchat.</p>
-<p><strong>Acesso de qualquer lugar sem apps extras:</strong> Telegram + WhatsApp (você já tem eles no celular).</p>
-<p><strong>Melhor pra times/trabalho:</strong> Slack ou Discord.</p>
-<p><strong>Acesso remoto mais seguro ao Webchat:</strong> Tailscale — VPN zero-trust, sem portas abertas, funciona de qualquer rede.</p>
-<h3>Multi-canal</h3>
-<p>Você pode habilitar <strong>múltiplos canais simultaneamente</strong>. Todos os canais compartilham o mesmo agente, memória e workspace. Mensagens de qualquer canal chegam no mesmo assistente.</p>
-<p>⚠️ <strong>Mensagens entre canais são restritas</strong> por design — o bot não vaza dados entre canais.</p>
-<h2>Acesso ao Webchat (Remoto)</h2>
-<p>O gateway faz bind em <code>127.0.0.1</code> (loopback). Para acessar o Webchat de outra máquina, use um <strong>túnel SSH</strong>:</p>
-<pre>
+</pre> <p>⚠️ Isso bloqueia chamadas de API pra Anthropic/OpenAI. Use apenas se você tiver um setup de modelo local.</p> <h2>Canais de Acesso</h2> <p>Múltiplas formas de interagir com seu Clawdbot de qualquer lugar:</p> <table> <tr><th>Canal</th><th>Tipo</th><th>Acesso</th><th>Configuração</th></tr> <tr><th>📱 **Telegram**</th><th>Mensageiro</th><th>Qualquer lugar (mobile/desktop)</th><th>Crie um bot via [@BotFather](https://t.me/BotFather)</th></tr> <tr><th>📲 **WhatsApp**</th><th>Mensageiro</th><th>Qualquer lugar (mobile/desktop)</th><th>Vincule via QR code (`clawdbot channels login`)</th></tr> <tr><th>💬 **Webchat**</th><th>Interface Web</th><th>Rede local / VPN</th><th>Integrado, roda na porta do gateway</th></tr> <tr><th>🌐 **Webchat (público)**</th><th>Interface Web</th><th>Qualquer lugar</th><th>Proxy reverso Nginx + certificado SSL</th></tr> <tr><th>🔒 **Tailscale**</th><th>VPN</th><th>Qualquer lugar (zero-trust)</th><th>Instale Tailscale no servidor + dispositivos</th></tr> <tr><th>💜 **Discord**</th><th>Mensageiro</th><th>Qualquer lugar</th><th>Crie um bot via Discord Developer Portal</th></tr> <tr><th>💼 **Slack**</th><th>Mensageiro</th><th>Qualquer lugar</th><th>Crie um Slack app + bot token</th></tr> <tr><th>🔵 **Signal**</th><th>Mensageiro</th><th>Qualquer lugar</th><th>Signal CLI ou dispositivo vinculado</th></tr> <tr><th>🟢 **Matrix**</th><th>Mensageiro</th><th>Qualquer lugar</th><th>Homeserver Matrix + conta de bot</th></tr> </table> <h3>Qual devo usar?</h3> <p><strong>Setup mais simples:</strong> Telegram — um bot token e pronto.</p> <p><strong>Mais privado:</strong> Signal ou Tailscale + Webchat.</p> <p><strong>Acesso de qualquer lugar sem apps extras:</strong> Telegram + WhatsApp (você já tem eles no celular).</p> <p><strong>Melhor pra times/trabalho:</strong> Slack ou Discord.</p> <p><strong>Acesso remoto mais seguro ao Webchat:</strong> Tailscale — VPN zero-trust, sem portas abertas, funciona de qualquer rede.</p> <h3>Multi-canal</h3> <p>Você pode habilitar <strong>múltiplos canais simultaneamente</strong>. Todos os canais compartilham o mesmo agente, memória e workspace. Mensagens de qualquer canal chegam no mesmo assistente.</p> <p>⚠️ <strong>Mensagens entre canais são restritas</strong> por design — o bot não vaza dados entre canais.</p> <h2>Acesso ao Webchat (Remoto)</h2> <p>O gateway faz bind em <code>127.0.0.1</code> (loopback). Para acessar o Webchat de outra máquina, use um <strong>túnel SSH</strong>:</p> <pre>
 # On your local machine (PC/Mac):
 ssh -L 18789:localhost:18789 root@your-server-ip
-</pre>
-<p>Depois abra no seu navegador:</p>
-<pre>
+</pre> <p>Depois abra no seu navegador:</p> <pre>
 http://127.0.0.1:18789/chat
-</pre>
-<p>Essa é a forma mais segura de acessar a interface web remotamente — sem portas expostas, criptografado via SSH.</p>
-<h2>WhatsApp: Dicas para Número Pessoal</h2>
-<p>Se você usar seu <strong>número pessoal do WhatsApp</strong> (modo self-chat), fique atento:</p>
-<ul>
-<li>⚠️ Por padrão, qualquer pessoa que te mandar mensagem pode receber uma resposta de código de pareamento do bot</li>
-<li>✅ <strong>Solução:</strong> Defina <code>dmPolicy: allowlist</code> com apenas seu número pra evitar isso:</li>
-</ul>
-<pre>
+</pre> <p>Essa é a forma mais segura de acessar a interface web remotamente — sem portas expostas, criptografado via SSH.</p> <h2>WhatsApp: Dicas para Número Pessoal</h2> <p>Se você usar seu <strong>número pessoal do WhatsApp</strong> (modo self-chat), fique atento:</p> <ul> <li>⚠️ Por padrão, qualquer pessoa que te mandar mensagem pode receber uma resposta de código de pareamento do bot</li> <li>✅ <strong>Solução:</strong> Defina <code>dmPolicy: allowlist</code> com apenas seu número pra evitar isso:</li> </ul> <pre>
 {
   &quot;channels&quot;: {
     &quot;whatsapp&quot;: {
@@ -275,92 +113,50 @@ http://127.0.0.1:18789/chat
     }
   }
 }
-</pre>
-<ul>
-<li>🔄 <strong>Recomendado:</strong> Migre pra um <strong>número dedicado</strong> o mais rápido possível pra um setup mais limpo</li>
-</ul>
-<h2>Ferramentas e Skills Recomendadas</h2>
-<p>Turbine seu Clawdbot com essas ferramentas adicionais:</p>
-<h3>🛠 Ferramentas CLI</h3>
-<table>
-<tr><th>Ferramenta</th><th>Instalação</th><th>Finalidade</th></tr>
-<tr><th>[Codex CLI](https://github.com/openai/codex)</th><th>`npm i -g @openai/codex`</th><th>Agente de código IA (OpenAI)</th></tr>
-<tr><th>[agent-browser](https://github.com/vercel-labs/agent-browser)</th><th>`npm i -g agent-browser`</th><th>Automação de navegador headless pra agentes IA</th></tr>
-<tr><th>FFmpeg</th><th>`apt install ffmpeg`</th><th>Processamento de áudio/vídeo</th></tr>
-<tr><th>Faster Whisper</th><th>`pip install faster-whisper`</th><th>Transcrição de áudio local</th></tr>
-</table>
-<h3>🎨 Serviços de API</h3>
-<table>
-<tr><th>Serviço</th><th>Finalidade</th><th>Preço</th></tr>
-<tr><th>[OpenRouter](https://openrouter.ai)</th><th>Gateway pra múltiplos LLMs (modelos gratuitos disponíveis)</th><th>Tier gratuito + pay-per-use</th></tr>
-<tr><th>[Kie.ai](https://kie.ai)</th><th>Geração de imagem, vídeo e música (Veo 3.1, Flux, Suno)</th><th>Créditos</th></tr>
-<tr><th>[ElevenLabs](https://elevenlabs.io)</th><th>Text-to-speech (vozes realistas)</th><th>Tier gratuito + pago</th></tr>
-<tr><th>[Gamma](https://gamma.app)</th><th>Apresentações e documentos com IA</th><th>Tier gratuito + pago</th></tr>
-<tr><th>[HeyGen](https://heygen.com)</th><th>Avatares de vídeo com IA</th><th>Créditos</th></tr>
-</table>
-<h3>📚 Skills (para Codex / Claude Code)</h3>
-<table>
-<tr><th>Skill</th><th>Instalação</th><th>Finalidade</th></tr>
-<tr><th>[Remotion Skills](https://github.com/linnoff88-dev/remotion-skills)</th><th>Copie para `.codex/skills/`</th><th>Crie vídeos programaticamente com React</th></tr>
-</table>
-<pre>
+</pre> <ul> <li>🔄 <strong>Recomendado:</strong> Migre pra um <strong>número dedicado</strong> o mais rápido possível pra um setup mais limpo</li> </ul> <h2>Ferramentas e Skills Recomendadas</h2> <p>Turbine seu Clawdbot com essas ferramentas adicionais:</p> <h3>🛠 Ferramentas CLI</h3> <table> <tr><th>Ferramenta</th><th>Instalação</th><th>Finalidade</th></tr> <tr><th>[Codex CLI](https://github.com/openai/codex)</th><th>`npm i -g @openai/codex`</th><th>Agente de código IA (OpenAI)</th></tr> <tr><th>[agent-browser](https://github.com/vercel-labs/agent-browser)</th><th>`npm i -g agent-browser`</th><th>Automação de navegador headless pra agentes IA</th></tr> <tr><th>FFmpeg</th><th>`apt install ffmpeg`</th><th>Processamento de áudio/vídeo</th></tr> <tr><th>Faster Whisper</th><th>`pip install faster-whisper`</th><th>Transcrição de áudio local</th></tr> </table> <h3>🎨 Serviços de API</h3> <table> <tr><th>Serviço</th><th>Finalidade</th><th>Preço</th></tr> <tr><th>[OpenRouter](https://openrouter.ai)</th><th>Gateway pra múltiplos LLMs (modelos gratuitos disponíveis)</th><th>Tier gratuito + pay-per-use</th></tr> <tr><th>[Kie.ai](https://kie.ai)</th><th>Geração de imagem, vídeo e música (Veo 3.1, Flux, Suno)</th><th>Créditos</th></tr> <tr><th>[ElevenLabs](https://elevenlabs.io)</th><th>Text-to-speech (vozes realistas)</th><th>Tier gratuito + pago</th></tr> <tr><th>[Gamma](https://gamma.app)</th><th>Apresentações e documentos com IA</th><th>Tier gratuito + pago</th></tr> <tr><th>[HeyGen](https://heygen.com)</th><th>Avatares de vídeo com IA</th><th>Créditos</th></tr> </table> <h3>📚 Skills (para Codex / Claude Code)</h3> <table> <tr><th>Skill</th><th>Instalação</th><th>Finalidade</th></tr> <tr><th>[Remotion Skills](https://github.com/linnoff88-dev/remotion-skills)</th><th>Copie para `.codex/skills/`</th><th>Crie vídeos programaticamente com React</th></tr> </table> <pre>
 # Install Remotion Skills for Codex
 git clone https://github.com/linnoff88-dev/remotion-skills.git /tmp/remotion-skills
 mkdir -p .codex/skills
 cp -r /tmp/remotion-skills/skills/remotion .codex/skills/
-</pre>
-<h3>🤖 Organização de LLMs</h3>
-<p>Estratégia recomendada de modelos:</p>
-<table>
-<tr><th>Modelo</th><th>Provedor</th><th>Caso de Uso</th><th>Custo</th></tr>
-<tr><th>Claude Opus 4.5</th><th>Anthropic Max</th><th>Assistente principal (conversas, tarefas)</th><th>Plano mensal</th></tr>
-<tr><th>gpt-5.2-codex</th><th>OpenAI ChatGPT Team</th><th>Geração de código (prioridade)</th><th>Plano mensal</th></tr>
-<tr><th>Modelos gratuitos</th><th>OpenRouter</th><th>Sub-agentes, tarefas secundárias</th><th>Gratuito</th></tr>
-</table>
-<p><strong>Modelos gratuitos no OpenRouter:</strong> DeepSeek R1, Llama 3.1 405B, Llama 3.3 70B, Gemini 2.0 Flash, Qwen3 Coder</p>
-<h2>Requisitos</h2>
-<ul>
-<li>Docker Engine 24+</li>
-<li>Docker Compose v2+</li>
-<li>Pelo menos 2GB de RAM (4GB recomendado com Whisper)</li>
-</ul>
-<h2>Solução de Problemas</h2>
-<h3>Windows</h3>
-<table>
-<tr><th>Erro</th><th>Causa</th><th>Solução</th></tr>
-<tr><th>`open //./pipe/dockerDesktopLinuxEngine: O sistema não pode encontrar o arquivo`</th><th>Docker Desktop não está rodando</th><th>Abra o Docker Desktop e aguarde ele iniciar</th></tr>
-<tr><th>`.env not found`</th><th>Arquivo de config faltando</th><th>Execute `copy .env.example .env` e edite com `notepad .env`</th></tr>
-<tr><th>`the attribute version is obsolete`</th><th>Formato antigo do docker-compose</th><th>Ignore (inofensivo) ou atualize pra versão mais recente do docker-clawdbot</th></tr>
-<tr><th>`WSL docker-desktop Stopped`</th><th>WSL não iniciou</th><th>Abra o Docker Desktop — ele inicia o WSL automaticamente</th></tr>
-<tr><th>Build trava ou falha</th><th>RAM insuficiente</th><th>Garanta pelo menos 4GB alocados pro Docker (Settings → Resources)</th></tr>
-</table>
-<h3>Linux / Mac</h3>
-<table>
-<tr><th>Erro</th><th>Causa</th><th>Solução</th></tr>
-<tr><th>`permission denied`</th><th>Não está no grupo docker</th><th>Execute `sudo usermod -aG docker $USER` e depois faça logout/login</th></tr>
-<tr><th>`port already in use`</th><th>Outro serviço na porta 18789</th><th>Mude a porta no `docker-compose.yml` ou pare o outro serviço</th></tr>
-<tr><th>`no space left on device`</th><th>Disco cheio</th><th>Execute `docker system prune -a` pra limpar imagens antigas</th></tr>
-</table>
-<h3>Docker / Container</h3>
-<table>
-<tr><th>Erro</th><th>Causa</th><th>Solução</th></tr>
-<tr><th>`exec entrypoint.sh: no such file or directory`</th><th>Finais de linha CRLF do Windows</th><th>Isso é corrigido automaticamente pelo `.gitattributes` e o Dockerfile. Se ainda acontecer: `git config core.autocrlf input` e clone novamente. Ou abra `entrypoint.sh` no VS Code, mude CRLF → LF (canto inferior direito), salve, rebuild.</th></tr>
-<tr><th>`error: unknown option &#x27;--foreground&#x27;`</th><th>Dockerfile antigo usando comando errado</th><th>Atualize o Dockerfile — CMD deve ser `[&quot;clawdbot&quot;, &quot;gateway&quot;, &quot;run&quot;]` (não `start --foreground`)</th></tr>
-<tr><th>`npm error: spawn git ENOENT`</th><th>Git não instalado na imagem</th><th>Adicione `git` na linha `apt-get install` do Dockerfile</th></tr>
-<tr><th>Container reiniciando em loop</th><th>Verifique `docker logs clawdbot` pro erro específico</th><th>Veja os erros acima</th></tr>
-</table>
-<h3>Geral</h3>
-<table>
-<tr><th>Erro</th><th>Solução</th></tr>
-<tr><th>Bot não responde</th><th>Verifique os logs: `docker compose logs -f`</th></tr>
-<tr><th>Erros de API</th><th>Verifique se as API keys no `.env` estão corretas</th></tr>
-<tr><th>Não consegue acessar o Webchat</th><th>Use túnel SSH: `ssh -L 18789:localhost:18789 user@server`</th></tr>
-</table>
-<h2>Contribuindo</h2>
-<p>PRs são bem-vindas! Por favor siga o checklist de segurança em <a href="SECURITY.md">SECURITY.md</a>.</p>
-<h2>Licença</h2>
-<p>MIT</p>
-</div>
-<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-docker-clawdbot">arckhe-docker-clawdbot</a></div>
-</body>
-</html>
+</pre> <h3>🤖 Organização de LLMs</h3> <p>Estratégia recomendada de modelos:</p> <table> <tr><th>Modelo</th><th>Provedor</th><th>Caso de Uso</th><th>Custo</th></tr> <tr><th>Claude Opus 4.5</th><th>Anthropic Max</th><th>Assistente principal (conversas, tarefas)</th><th>Plano mensal</th></tr> <tr><th>gpt-5.2-codex</th><th>OpenAI ChatGPT Team</th><th>Geração de código (prioridade)</th><th>Plano mensal</th></tr> <tr><th>Modelos gratuitos</th><th>OpenRouter</th><th>Sub-agentes, tarefas secundárias</th><th>Gratuito</th></tr> </table> <p><strong>Modelos gratuitos no OpenRouter:</strong> DeepSeek R1, Llama 3.1 405B, Llama 3.3 70B, Gemini 2.0 Flash, Qwen3 Coder</p> <h2>Requisitos</h2> <ul> <li>Docker Engine 24+</li> <li>Docker Compose v2+</li> <li>Pelo menos 2GB de RAM (4GB recomendado com Whisper)</li> </ul> <h2>Solução de Problemas</h2> <h3>Windows</h3> <table> <tr><th>Erro</th><th>Causa</th><th>Solução</th></tr> <tr><th>`open //./pipe/dockerDesktopLinuxEngine: O sistema não pode encontrar o arquivo`</th><th>Docker Desktop não está rodando</th><th>Abra o Docker Desktop e aguarde ele iniciar</th></tr> <tr><th>`.env not found`</th><th>Arquivo de config faltando</th><th>Execute `copy .env.example .env` e edite com `notepad .env`</th></tr> <tr><th>`the attribute version is obsolete`</th><th>Formato antigo do docker-compose</th><th>Ignore (inofensivo) ou atualize pra versão mais recente do docker-clawdbot</th></tr> <tr><th>`WSL docker-desktop Stopped`</th><th>WSL não iniciou</th><th>Abra o Docker Desktop — ele inicia o WSL automaticamente</th></tr> <tr><th>Build trava ou falha</th><th>RAM insuficiente</th><th>Garanta pelo menos 4GB alocados pro Docker (Settings → Resources)</th></tr> </table> <h3>Linux / Mac</h3> <table> <tr><th>Erro</th><th>Causa</th><th>Solução</th></tr> <tr><th>`permission denied`</th><th>Não está no grupo docker</th><th>Execute `sudo usermod -aG docker $USER` e depois faça logout/login</th></tr> <tr><th>`port already in use`</th><th>Outro serviço na porta 18789</th><th>Mude a porta no `docker-compose.yml` ou pare o outro serviço</th></tr> <tr><th>`no space left on device`</th><th>Disco cheio</th><th>Execute `docker system prune -a` pra limpar imagens antigas</th></tr> </table> <h3>Docker / Container</h3> <table> <tr><th>Erro</th><th>Causa</th><th>Solução</th></tr> <tr><th>`exec entrypoint.sh: no such file or directory`</th><th>Finais de linha CRLF do Windows</th><th>Isso é corrigido automaticamente pelo `.gitattributes` e o Dockerfile. Se ainda acontecer: `git config core.autocrlf input` e clone novamente. Ou abra `entrypoint.sh` no VS Code, mude CRLF → LF (canto inferior direito), salve, rebuild.</th></tr> <tr><th>`error: unknown option &#x27;--foreground&#x27;`</th><th>Dockerfile antigo usando comando errado</th><th>Atualize o Dockerfile — CMD deve ser `[&quot;clawdbot&quot;, &quot;gateway&quot;, &quot;run&quot;]` (não `start --foreground`)</th></tr> <tr><th>`npm error: spawn git ENOENT`</th><th>Git não instalado na imagem</th><th>Adicione `git` na linha `apt-get install` do Dockerfile</th></tr> <tr><th>Container reiniciando em loop</th><th>Verifique `docker logs clawdbot` pro erro específico</th><th>Veja os erros acima</th></tr> </table> <h3>Geral</h3> <table> <tr><th>Erro</th><th>Solução</th></tr> <tr><th>Bot não responde</th><th>Verifique os logs: `docker compose logs -f`</th></tr> <tr><th>Erros de API</th><th>Verifique se as API keys no `.env` estão corretas</th></tr> <tr><th>Não consegue acessar o Webchat</th><th>Use túnel SSH: `ssh -L 18789:localhost:18789 user@server`</th></tr> </table> <h2>Contribuindo</h2> <p>PRs são bem-vindas! Por favor siga o checklist de segurança em <a href="SECURITY.md">SECURITY.md</a>.</p> <h2>Licença</h2> <p>MIT</p> </div> <div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-docker-clawdbot">arckhe-docker-clawdbot</a></div> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 

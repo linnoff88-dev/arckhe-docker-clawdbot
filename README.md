@@ -330,11 +330,11 @@ Turbine seu Clawdbot com essas ferramentas adicionais:
 
 | Skill | Instalação | Finalidade |
 |-------|------------|------------|
-| [Remotion Skills](https://github.com/linnoff88-dev/remotion-skills) | Copie para `.codex/skills/` | Crie vídeos programaticamente com React |
+| [Remotion Skills](https://github.com/linnoff88-dev/arckhe-remotion-skills) | Copie para `.codex/skills/` | Crie vídeos programaticamente com React |
 
 ```bash
 # Install Remotion Skills for Codex
-git clone https://github.com/linnoff88-dev/remotion-skills.git /tmp/remotion-skills
+git clone https://github.com/linnoff88-dev/arckhe-remotion-skills.git /tmp/remotion-skills
 mkdir -p .codex/skills
 cp -r /tmp/remotion-skills/skills/remotion .codex/skills/
 ```
